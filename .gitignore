@@ -34,3 +34,6 @@ bld/
 ## Dapr
 .dapr/
 smoke-*.log
+
+# Shared CI scripts, checked out by the CI workflow
+.ci-shared/
