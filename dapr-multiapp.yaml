@@ -5,7 +5,7 @@ apps:
   - appID: ActorService
     appDirPath: ./service
     appPort: 5008
-    command: ["dotnet", "run", "--framework", "net8.0"]
+    command: ["dotnet", "run", "--framework", "net10.0"]
   - appID: ActorClient
     appDirPath: ./client
-    command: ["dotnet", "run", "--framework", "net8.0"]
+    command: ["dotnet", "run", "--framework", "net10.0"]

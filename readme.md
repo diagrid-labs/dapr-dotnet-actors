@@ -56,11 +56,11 @@ This will start:
 ```bash
 # Terminal 1 - Start the actor service
 cd service
-dapr run --app-id ActorService --app-port 5008 --resources-path ../resources -- dotnet run --framework net8.0
+dapr run --app-id ActorService --app-port 5008 --resources-path ../resources -- dotnet run --framework net10.0
 
 # Terminal 2 - Start the client (after service is running)
 cd client
-dapr run --app-id ActorClient --resources-path ../resources -- dotnet run --framework net8.0
+dapr run --app-id ActorClient --resources-path ../resources -- dotnet run --framework net10.0
 ```
 
 

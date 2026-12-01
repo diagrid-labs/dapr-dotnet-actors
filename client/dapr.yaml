@@ -4,4 +4,4 @@ common:
 apps:
   - appID: ActorClient
     appDirPath: ./
-    command: ["dotnet", "run", "--framework", "net8.0"]
+    command: ["dotnet", "run", "--framework", "net10.0"]
