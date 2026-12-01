@@ -7,7 +7,13 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Actor.ServiceLight", "servi
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Actor.Client", "client\Actor.Client.csproj", "{F7690CB3-BB44-4CFD-8589-10E26F25DB4C}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Actor.Interfaces", "interfaces\Light.Interfaces.csproj", "{1F4FDD21-00E1-4539-899D-2F148BB67A98}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Light.Interfaces", "interfaces\Light.Interfaces.csproj", "{1F4FDD21-00E1-4539-899D-2F148BB67A98}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{0AB3BF05-4346-4AA6-1389-037BE0695223}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Actor.ServiceLight.Tests", "tests\Actor.ServiceLight.Tests\Actor.ServiceLight.Tests.csproj", "{A25BBBE1-E7B6-4A2E-90AD-7F17655DFE2D}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "service", "service", "{226567F5-DD15-7888-5BF1-C4407778305A}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -55,8 +61,23 @@ Global
 		{1F4FDD21-00E1-4539-899D-2F148BB67A98}.Release|x64.Build.0 = Release|Any CPU
 		{1F4FDD21-00E1-4539-899D-2F148BB67A98}.Release|x86.ActiveCfg = Release|Any CPU
 		{1F4FDD21-00E1-4539-899D-2F148BB67A98}.Release|x86.Build.0 = Release|Any CPU
+		{A25BBBE1-E7B6-4A2E-90AD-7F17655DFE2D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A25BBBE1-E7B6-4A2E-90AD-7F17655DFE2D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A25BBBE1-E7B6-4A2E-90AD-7F17655DFE2D}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{A25BBBE1-E7B6-4A2E-90AD-7F17655DFE2D}.Debug|x64.Build.0 = Debug|Any CPU
+		{A25BBBE1-E7B6-4A2E-90AD-7F17655DFE2D}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{A25BBBE1-E7B6-4A2E-90AD-7F17655DFE2D}.Debug|x86.Build.0 = Debug|Any CPU
+		{A25BBBE1-E7B6-4A2E-90AD-7F17655DFE2D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A25BBBE1-E7B6-4A2E-90AD-7F17655DFE2D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A25BBBE1-E7B6-4A2E-90AD-7F17655DFE2D}.Release|x64.ActiveCfg = Release|Any CPU
+		{A25BBBE1-E7B6-4A2E-90AD-7F17655DFE2D}.Release|x64.Build.0 = Release|Any CPU
+		{A25BBBE1-E7B6-4A2E-90AD-7F17655DFE2D}.Release|x86.ActiveCfg = Release|Any CPU
+		{A25BBBE1-E7B6-4A2E-90AD-7F17655DFE2D}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{A25BBBE1-E7B6-4A2E-90AD-7F17655DFE2D} = {0AB3BF05-4346-4AA6-1389-037BE0695223}
 	EndGlobalSection
 EndGlobal
