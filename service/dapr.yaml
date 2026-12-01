@@ -6,4 +6,4 @@ apps:
     appDirPath: ./
     appPort: 5008
     daprHTTPPort: 3500
-    command: ["dotnet", "run", "--framework", "net8.0"]
+    command: ["dotnet", "run", "--framework", "net10.0"]

@@ -10,15 +10,18 @@ This project demonstrates Dapr actors with a service that hosts actors and a cli
 
 ## Prerequisites
 
-1. Install Dapr CLI: https://docs.dapr.io/getting-started/install-dapr-cli/
-2. Install Redis (for state store):
+1. Install the [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0).
+2. Install the Dapr CLI: https://docs.dapr.io/getting-started/install-dapr-cli/
+3. Initialize Dapr with runtime 1.19.2. If you already have an older Dapr runtime initialized (for example 1.16 from an earlier demo), uninstall it first:
    ```bash
-   # macOS with Homebrew
-   brew install redis
-   brew services start redis
-   
-   # Or use Docker
-   docker run -d -p 6379:6379 redis:alpine
+   dapr uninstall
+   dapr init --runtime-version 1.19.2
+   dapr --version
+   ```
+   `dapr --version` must show `Runtime version: 1.19.2`.
+4. Redis is the state store for the actors, and it must listen on `localhost:6379`. `dapr init` already starts a Redis container (`dapr_redis`) there, so you don't need to install anything. If you use `dapr init --slim`, start Redis yourself:
+   ```bash
+   docker run -d -p 6379:6379 redis:7
    ```
 
 ## Running the Multi-App
@@ -56,11 +59,11 @@ This will start:
 ```bash
 # Terminal 1 - Start the actor service
 cd service
-dapr run --app-id ActorService --app-port 5008 --resources-path ../resources -- dotnet run --framework net8.0
+dapr run --app-id ActorService --app-port 5008 --resources-path ../resources -- dotnet run --framework net10.0
 
 # Terminal 2 - Start the client (after service is running)
 cd client
-dapr run --app-id ActorClient --resources-path ../resources -- dotnet run --framework net8.0
+dapr run --app-id ActorClient --resources-path ../resources -- dotnet run --framework net10.0
 ```
 
 
