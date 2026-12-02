@@ -67,6 +67,41 @@ dapr run --app-id ActorClient --resources-path ../resources -- dotnet run --fram
 ```
 
 
+## Inspect the actors with the Dapr Dev Dashboard
+
+The [Dapr Dev Dashboard](https://github.com/diagridio/dev-dashboard) is a local dev tool that shows the Dapr apps running on your machine. Look at the `LightActor` with ID `light-42` that the client creates, and its state.
+
+Install it on macOS or Linux:
+
+```sh
+curl -sSL https://raw.githubusercontent.com/diagridio/dev-dashboard/main/scripts/install.sh | sh
+```
+
+Or on Windows (PowerShell):
+
+```powershell
+iwr -useb https://raw.githubusercontent.com/diagridio/dev-dashboard/main/scripts/install.ps1 | iex
+```
+
+Start it while the demo is running:
+
+```sh
+diagrid-dev-dashboard
+```
+
+It opens your browser at `http://localhost:9090`.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/diagridio/dev-dashboard/main/docs/images/actors-dark.png">
+  <img alt="Dapr Dev Dashboard: actors" src="https://raw.githubusercontent.com/diagridio/dev-dashboard/main/docs/images/actors-light.png">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/diagridio/dev-dashboard/main/docs/images/actor-detail-dark.png">
+  <img alt="Dapr Dev Dashboard: actor detail" src="https://raw.githubusercontent.com/diagridio/dev-dashboard/main/docs/images/actor-detail-light.png">
+</picture>
+
+
 ## What the Application Does
 
 The client application:
@@ -108,6 +143,4 @@ The requests use the Dapr HTTP endpoint on port 3500 to invoke actor methods.
 
 ## Monitoring
 
-- Service metrics: http://localhost:9090/metrics
-- Client metrics: http://localhost:9091/metrics
-
+The run files don't set fixed metrics ports. The Dapr CLI picks a free metrics port for each sidecar. To use a fixed port, add `--metrics-port <port>` to the `dapr run` command in Option 3. To look at the running actors, use the Dapr Dev Dashboard described above.
